@@ -13,7 +13,10 @@
     height: inherit;
     opacity: .85;
 }
-.logo:hover, .logo2:hover{
+i{
+    opacity: .85;
+}
+.logo:hover, .logo2:hover, i:hover{
     opacity: 1;
 }
 .nav-link{
