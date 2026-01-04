@@ -1,0 +1,43 @@
+
+.bg__purble{
+    background-color: #181227;
+}
+
+.logo{
+    opacity: .85;
+    width: 35px;
+    height: 35px;
+}
+.logo2{
+    width: 110px;
+    height: inherit;
+    opacity: .85;
+}
+.logo:hover, .logo2:hover{
+    opacity: 1;
+}
+.nav-link{
+    color: #fff;
+    opacity: .85;
+}
+.nav-link:focus, .nav-link:hover {
+    color: #fff;
+    opacity: 1;}
+.green{
+    color: #6dbb00;
+}
+.green:hover {
+    color: #8ad325;
+}
+.btn{
+    color: #fff;
+    border-color: #fff;
+    border-radius: 20px;
+    opacity: .85;
+}
+.btn:hover {
+    color: #000000;
+    background-color:#fff;
+    opacity: 1;
+    
+}
